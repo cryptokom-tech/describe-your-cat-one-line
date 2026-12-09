@@ -1,8 +1,8 @@
 # Describe Your Cat in One Line
 
-[![make.fun](https://make.fun/c/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/badge)](https://make.fun/c/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
-[![make.fun rank](https://make.fun/c/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/rank/cryptokom-tech)](https://make.fun/c/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
-[![make.fun reward](https://make.fun/c/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/reward/cryptokom-tech)](https://make.fun/c/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![make.fun · u-jackxyz72-describe-your-cat-in-one-line-96d0b02e](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![rank](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/cryptokom-tech/describe-your-cat-one-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![reward](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/cryptokom-tech/describe-your-cat-one-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
 
 Entry for the [make.fun bounty "Describe Your Cat in One Line"](https://make.fun/c/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e) (pot $2, top 3 paid: $1 / $0.60 / $0.40).
 
